@@ -45,5 +45,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [A New Paradigm in Reading the Qur’ān: A Case Study of Sūrah Al-Muddaththir (74) Through the Lens of Consistent Preterism and the Israelite Context](muddaththir-preterism.md)
 * [The Covenantal Boundary of Revelation: A Textual Refutation of Global and Local Political Islam](refutation-political-islam.md)
 * [Apocalyptic Typology and Covenant Archetypes: Re-reading Dhū al-Qarnayn, Ya’jūj wa Ma’jūj, and the Abrahamic Lineages in Sūrahs 18 and 21](dhu-alqarnayn-typology.md)
+* [From Ihbiṭū to Jannatī: Reversing the Hubūṭ of Adam’s Selected Lineage in Sūrah Al-Fajr (89:27–30)](ihbitu-to-jannati.md)
 
 
