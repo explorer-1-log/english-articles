@@ -48,5 +48,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [From Ihbiṭū to Jannatī: Reversing the Hubūṭ of Adam’s Selected Lineage in Sūrah Al-Fajr (89:27–30)](ihbitu-to-jannati.md)
 * [The Architecture of Covenantal Audit: Al-Dhikr, Nasū, and Ghaflah Across the Nested Subsets of Adam, Abraham, and Israel](dhikr-nasu-ghaflah.md)
 * [Bayt al-‘Ankabūt and the Greater Reminder: Reclaiming Sūrah al-‘Ankabūt (29:41–51) Within the Abrahamic-Israelite Covenant](ankabut-dhikru-allahi-akbar.md)
+* [Covenantal Audit in Sūrah al-Naḥl (16:43–44): The Motif of al-Dhikr, Israelite Witnesses (‘Ulamā’ Banī Isrā’īl), and the Inheritance of the Covenanted Land (al-Arḍ) Through the Lens of Consistent Preterism](ahl-al-dhikr-16-43.md)
 
 
