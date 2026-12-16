@@ -47,5 +47,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Apocalyptic Typology and Covenant Archetypes: Re-reading Dhū al-Qarnayn, Ya’jūj wa Ma’jūj, and the Abrahamic Lineages in Sūrahs 18 and 21](dhu-alqarnayn-typology.md)
 * [From Ihbiṭū to Jannatī: Reversing the Hubūṭ of Adam’s Selected Lineage in Sūrah Al-Fajr (89:27–30)](ihbitu-to-jannati.md)
 * [The Architecture of Covenantal Audit: Al-Dhikr, Nasū, and Ghaflah Across the Nested Subsets of Adam, Abraham, and Israel](dhikr-nasu-ghaflah.md)
+* [Bayt al-‘Ankabūt and the Greater Reminder: Reclaiming Sūrah al-‘Ankabūt (29:41–51) Within the Abrahamic-Israelite Covenant](ankabut-dhikru-allahi-akbar.md)
 
 
