@@ -50,5 +50,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Bayt al-‘Ankabūt and the Greater Reminder: Reclaiming Sūrah al-‘Ankabūt (29:41–51) Within the Abrahamic-Israelite Covenant](ankabut-dhikru-allahi-akbar.md)
 * [Covenantal Audit in Sūrah al-Naḥl (16:43–44): The Motif of al-Dhikr, Israelite Witnesses (‘Ulamā’ Banī Isrā’īl), and the Inheritance of the Covenanted Land (al-Arḍ) Through the Lens of Consistent Preterism](ahl-al-dhikr-16-43.md)
 * [Deconstructing Al-Ākhirah: A Grammatical and Contextual Audit of "The Latter End" in the Qur’ān](akhirah-vs-afterlife.md)
+* [Yawm al-Qiyāmah as a Historical Terminus: A Grammatical and Contextual Audit of Sūrah Āli ‘Imrān 3:55 and the 70-Occurrence Corpus](qiyamah-3-55.md)
 
 
