@@ -52,5 +52,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Deconstructing Al-Ākhirah: A Grammatical and Contextual Audit of "The Latter End" in the Qur’ān](akhirah-vs-afterlife.md)
 * [Yawm al-Qiyāmah as a Historical Terminus: A Grammatical and Contextual Audit of Sūrah Āli ‘Imrān 3:55 and the 70-Occurrence Corpus](qiyamah-3-55.md)
 * [Methodological Update: Expanding Intratextual Analysis Through Parallel Passages](parallel-passages.md)
+* [Beyond Axial-Age Metaphysics: A Five-Pillar Intratextual Methodology and the Historical Reality of Al-Nar](al-nar-quran-methodology.md)
 
 
