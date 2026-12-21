@@ -53,5 +53,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Yawm al-Qiyāmah as a Historical Terminus: A Grammatical and Contextual Audit of Sūrah Āli ‘Imrān 3:55 and the 70-Occurrence Corpus](qiyamah-3-55.md)
 * [Methodological Update: Expanding Intratextual Analysis Through Parallel Passages](parallel-passages.md)
 * [Beyond Axial-Age Metaphysics: A Five-Pillar Intratextual Methodology and the Historical Reality of Al-Nar](al-nar-quran-methodology.md)
+* [Reunifying the Abrahamic Branches: Prophetic Audience, Torah Confirmation, and Historical Reckoning in the Qur’ān](reunifying-abrahamic-branches.md)
 
 
