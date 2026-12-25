@@ -55,5 +55,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Beyond Axial-Age Metaphysics: A Five-Pillar Intratextual Methodology and the Historical Reality of Al-Nar](al-nar-quran-methodology.md)
 * [Reunifying the Abrahamic Branches: Prophetic Audience, Torah Confirmation, and Historical Reckoning in the Qur’ān](reunifying-abrahamic-branches.md)
 * [The Illusion of Absolute Entitlement: The Inheritance Promise of Genesis, the Historical Reality of Torah 1, the Uncertainty of Torah 2, and the Failure of Pauline Theology](genesis-promise-vs-torah-1.md)
+* [Localized Covenant or Universal Expansion? Re-examining the Prophetic Perimeter, Abrahamic Kinship, and Audience Relevance in the Qur’ān](local-covenant-vs-universal-conversion.md)
 
 
