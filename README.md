@@ -57,5 +57,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [The Illusion of Absolute Entitlement: The Inheritance Promise of Genesis, the Historical Reality of Torah 1, the Uncertainty of Torah 2, and the Failure of Pauline Theology](genesis-promise-vs-torah-1.md)
 * [Localized Covenant or Universal Expansion? Re-examining the Prophetic Perimeter, Abrahamic Kinship, and Audience Relevance in the Qur’ān](local-covenant-vs-universal-conversion.md)
 * [Beyond Israel-Only: The Pan-Abrahamic Covenant, Bloodline Reunification, and Local Prophetic Logistics in the Qur’an](pan-abrahamic-vs-israel-only.md)
+* [Semitic-Ishmaelite, Not "Arab": Auditing Prophet Muhammad’s Lineage Through the Qur’ān, the Pentateuch, and the Pan-Abrahamic Framework](ishmaelite-not-arab.md)
 
 
