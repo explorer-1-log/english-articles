@@ -58,5 +58,6 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Localized Covenant or Universal Expansion? Re-examining the Prophetic Perimeter, Abrahamic Kinship, and Audience Relevance in the Qur’ān](local-covenant-vs-universal-conversion.md)
 * [Beyond Israel-Only: The Pan-Abrahamic Covenant, Bloodline Reunification, and Local Prophetic Logistics in the Qur’an](pan-abrahamic-vs-israel-only.md)
 * [Semitic-Ishmaelite, Not "Arab": Auditing Prophet Muhammad’s Lineage Through the Qur’ān, the Pentateuch, and the Pan-Abrahamic Framework](ishmaelite-not-arab.md)
+* [Dismantling the Myth of "Dhimmī," Imperial Jizyah, and Second-Class Citizenship: Reclaiming Sūrah al-Tawbah (Sūrah 9) Through the Pan-Abrahamic Framework](dhimmi-jizyah-myth.md)
 
 
