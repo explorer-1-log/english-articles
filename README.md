@@ -60,6 +60,7 @@ Welcome to my personal archive of English articles. Here is the list of publishe
 * [Semitic-Ishmaelite, Not "Arab": Auditing Prophet Muhammad’s Lineage Through the Qur’ān, the Pentateuch, and the Pan-Abrahamic Framework](ishmaelite-not-arab.md)
 * [Dismantling the Myth of "Dhimmī," Imperial Jizyah, and Second-Class Citizenship: Reclaiming Sūrah al-Tawbah (Sūrah 9) Through the Pan-Abrahamic Framework](dhimmi-jizyah-myth.md)
 * [Linguistic Clarity, Covenantal Lineage, and Legal Boundaries: Auditing A‘jamī, Tanzīl, Al-A‘rāb, and Related Terms in the Pan-Abrahamic Framework](ajami-arabi-mubin-related-term.md)
+* [Pharaoh in the Pan-Abrahamic Framework: Jurisdictional Boundaries, Genealogical Identifiers, and Historical Reckoning Outside the Covenant](pharaoh-pan-abrahamic-framework.md)
 
 
 
